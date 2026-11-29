@@ -1,0 +1,12 @@
+
+Name: John Doe
+Email: john@example.com
+
+Skills:
+Python, Java, SQL
+
+Experience:
+2 years in Python development.
+
+Education:
+Bachelor of Technology

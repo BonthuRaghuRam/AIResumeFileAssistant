@@ -1,0 +1,12 @@
+
+Name: Sarah Smith
+Email: sarah@example.com
+
+Skills:
+Java, Spring Boot, Microservices
+
+Experience:
+3 years in Java backend development.
+
+Education:
+Bachelor of Technology
