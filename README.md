@@ -4,6 +4,7 @@ An AI-powered Resume File Assistant built using **Python and Google Gemini**. Th
 
 Instead of manually opening multiple resume files, users can simply ask the assistant questions such as:
 
+
 - List all resumes available in the resumes folder.
 - Find all resumes mentioning Python experience.
 - Read a candidate's resume and explain their skills.
