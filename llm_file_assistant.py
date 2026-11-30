@@ -1,20 +1,3 @@
-
-"""
-AI Resume File Assistant
-------------------------
-An AI-powered resume management application using
-Google Gemini Function Calling.
-
-Available tools:
-1. read_file()
-2. list_files()
-3. write_file()
-4. search_in_file()
-
-Supported formats:
-PDF, TXT, DOCX
-"""
-
 import os
 from pathlib import Path
 
